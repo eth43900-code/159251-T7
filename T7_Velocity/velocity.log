@@ -1,0 +1,85 @@
+2025-11-13 17:05:19,669 - Log4JLogChute initialized using file 'velocity.log'
+2025-11-13 17:05:19,670 - Initializing Velocity, Calling init()...
+2025-11-13 17:05:19,670 - Starting Apache Velocity v1.7 (compiled: 2010-11-19 12:14:37)
+2025-11-13 17:05:19,670 - Default Properties File: org\apache\velocity\runtime\defaults\velocity.properties
+2025-11-13 17:05:19,670 - Trying to use logger class org.apache.velocity.runtime.log.AvalonLogChute
+2025-11-13 17:05:19,670 - Target log system for org.apache.velocity.runtime.log.AvalonLogChute is not available (java.lang.NoClassDefFoundError: org/apache/log/format/Formatter).  Falling back to next log system...
+2025-11-13 17:05:19,670 - Trying to use logger class org.apache.velocity.runtime.log.Log4JLogChute
+2025-11-13 17:05:19,670 - Using logger class org.apache.velocity.runtime.log.Log4JLogChute
+2025-11-13 17:05:19,675 - ResourceLoader instantiated: org.apache.velocity.runtime.resource.loader.FileResourceLoader
+2025-11-13 17:05:19,676 - Do unicode file recognition:  false
+2025-11-13 17:05:19,676 - FileResourceLoader : adding path '.'
+2025-11-13 17:05:19,689 - ResourceCache: initialized (class org.apache.velocity.runtime.resource.ResourceCacheImpl) with class java.util.Collections$SynchronizedMap cache map.
+2025-11-13 17:05:19,692 - Loaded System Directive: org.apache.velocity.runtime.directive.Stop
+2025-11-13 17:05:19,693 - Loaded System Directive: org.apache.velocity.runtime.directive.Define
+2025-11-13 17:05:19,693 - Loaded System Directive: org.apache.velocity.runtime.directive.Break
+2025-11-13 17:05:19,694 - Loaded System Directive: org.apache.velocity.runtime.directive.Evaluate
+2025-11-13 17:05:19,695 - Loaded System Directive: org.apache.velocity.runtime.directive.Literal
+2025-11-13 17:05:19,696 - Loaded System Directive: org.apache.velocity.runtime.directive.Macro
+2025-11-13 17:05:19,698 - Loaded System Directive: org.apache.velocity.runtime.directive.Parse
+2025-11-13 17:05:19,699 - Loaded System Directive: org.apache.velocity.runtime.directive.Include
+2025-11-13 17:05:19,699 - Loaded System Directive: org.apache.velocity.runtime.directive.Foreach
+2025-11-13 17:05:19,728 - Created '20' parsers.
+2025-11-13 17:05:19,733 - Velocimacro : "velocimacro.library" is not set.  Trying default library: VM_global_library.vm
+2025-11-13 17:05:19,733 - Velocimacro : Default library not found.
+2025-11-13 17:05:19,733 - Velocimacro : allowInline = true : VMs can be defined inline in templates
+2025-11-13 17:05:19,733 - Velocimacro : allowInlineToOverride = false : VMs defined inline may NOT replace previous VM definitions
+2025-11-13 17:05:19,733 - Velocimacro : allowInlineLocal = false : VMs defined inline will be global in scope if allowed.
+2025-11-13 17:05:19,733 - Velocimacro : autoload off : VM system will not automatically reload global library macros
+2025-11-13 17:05:50,409 - Log4JLogChute initialized using file 'velocity.log'
+2025-11-13 17:05:50,409 - Initializing Velocity, Calling init()...
+2025-11-13 17:05:50,409 - Starting Apache Velocity v1.7 (compiled: 2010-11-19 12:14:37)
+2025-11-13 17:05:50,409 - Default Properties File: org\apache\velocity\runtime\defaults\velocity.properties
+2025-11-13 17:05:50,410 - Trying to use logger class org.apache.velocity.runtime.log.AvalonLogChute
+2025-11-13 17:05:50,410 - Target log system for org.apache.velocity.runtime.log.AvalonLogChute is not available (java.lang.NoClassDefFoundError: org/apache/log/format/Formatter).  Falling back to next log system...
+2025-11-13 17:05:50,410 - Trying to use logger class org.apache.velocity.runtime.log.Log4JLogChute
+2025-11-13 17:05:50,410 - Using logger class org.apache.velocity.runtime.log.Log4JLogChute
+2025-11-13 17:05:50,415 - ResourceLoader instantiated: org.apache.velocity.runtime.resource.loader.FileResourceLoader
+2025-11-13 17:05:50,416 - Do unicode file recognition:  false
+2025-11-13 17:05:50,416 - FileResourceLoader : adding path '.'
+2025-11-13 17:05:50,426 - ResourceCache: initialized (class org.apache.velocity.runtime.resource.ResourceCacheImpl) with class java.util.Collections$SynchronizedMap cache map.
+2025-11-13 17:05:50,428 - Loaded System Directive: org.apache.velocity.runtime.directive.Stop
+2025-11-13 17:05:50,429 - Loaded System Directive: org.apache.velocity.runtime.directive.Define
+2025-11-13 17:05:50,430 - Loaded System Directive: org.apache.velocity.runtime.directive.Break
+2025-11-13 17:05:50,431 - Loaded System Directive: org.apache.velocity.runtime.directive.Evaluate
+2025-11-13 17:05:50,431 - Loaded System Directive: org.apache.velocity.runtime.directive.Literal
+2025-11-13 17:05:50,432 - Loaded System Directive: org.apache.velocity.runtime.directive.Macro
+2025-11-13 17:05:50,434 - Loaded System Directive: org.apache.velocity.runtime.directive.Parse
+2025-11-13 17:05:50,435 - Loaded System Directive: org.apache.velocity.runtime.directive.Include
+2025-11-13 17:05:50,436 - Loaded System Directive: org.apache.velocity.runtime.directive.Foreach
+2025-11-13 17:05:50,464 - Created '20' parsers.
+2025-11-13 17:05:50,469 - Velocimacro : "velocimacro.library" is not set.  Trying default library: VM_global_library.vm
+2025-11-13 17:05:50,469 - Velocimacro : Default library not found.
+2025-11-13 17:05:50,469 - Velocimacro : allowInline = true : VMs can be defined inline in templates
+2025-11-13 17:05:50,469 - Velocimacro : allowInlineToOverride = false : VMs defined inline may NOT replace previous VM definitions
+2025-11-13 17:05:50,469 - Velocimacro : allowInlineLocal = false : VMs defined inline will be global in scope if allowed.
+2025-11-13 17:05:50,469 - Velocimacro : autoload off : VM system will not automatically reload global library macros
+2025-11-13 17:06:25,870 - Log4JLogChute initialized using file 'velocity.log'
+2025-11-13 17:06:25,871 - Initializing Velocity, Calling init()...
+2025-11-13 17:06:25,871 - Starting Apache Velocity v1.7 (compiled: 2010-11-19 12:14:37)
+2025-11-13 17:06:25,871 - Default Properties File: org\apache\velocity\runtime\defaults\velocity.properties
+2025-11-13 17:06:25,871 - Trying to use logger class org.apache.velocity.runtime.log.AvalonLogChute
+2025-11-13 17:06:25,871 - Target log system for org.apache.velocity.runtime.log.AvalonLogChute is not available (java.lang.NoClassDefFoundError: org/apache/log/format/Formatter).  Falling back to next log system...
+2025-11-13 17:06:25,871 - Trying to use logger class org.apache.velocity.runtime.log.Log4JLogChute
+2025-11-13 17:06:25,871 - Using logger class org.apache.velocity.runtime.log.Log4JLogChute
+2025-11-13 17:06:25,876 - ResourceLoader instantiated: org.apache.velocity.runtime.resource.loader.FileResourceLoader
+2025-11-13 17:06:25,877 - Do unicode file recognition:  false
+2025-11-13 17:06:25,877 - FileResourceLoader : adding path '.'
+2025-11-13 17:06:25,887 - ResourceCache: initialized (class org.apache.velocity.runtime.resource.ResourceCacheImpl) with class java.util.Collections$SynchronizedMap cache map.
+2025-11-13 17:06:25,889 - Loaded System Directive: org.apache.velocity.runtime.directive.Stop
+2025-11-13 17:06:25,890 - Loaded System Directive: org.apache.velocity.runtime.directive.Define
+2025-11-13 17:06:25,891 - Loaded System Directive: org.apache.velocity.runtime.directive.Break
+2025-11-13 17:06:25,892 - Loaded System Directive: org.apache.velocity.runtime.directive.Evaluate
+2025-11-13 17:06:25,892 - Loaded System Directive: org.apache.velocity.runtime.directive.Literal
+2025-11-13 17:06:25,893 - Loaded System Directive: org.apache.velocity.runtime.directive.Macro
+2025-11-13 17:06:25,895 - Loaded System Directive: org.apache.velocity.runtime.directive.Parse
+2025-11-13 17:06:25,896 - Loaded System Directive: org.apache.velocity.runtime.directive.Include
+2025-11-13 17:06:25,897 - Loaded System Directive: org.apache.velocity.runtime.directive.Foreach
+2025-11-13 17:06:25,921 - Created '20' parsers.
+2025-11-13 17:06:25,925 - Velocimacro : "velocimacro.library" is not set.  Trying default library: VM_global_library.vm
+2025-11-13 17:06:25,925 - Velocimacro : Default library not found.
+2025-11-13 17:06:25,925 - Velocimacro : allowInline = true : VMs can be defined inline in templates
+2025-11-13 17:06:25,925 - Velocimacro : allowInlineToOverride = false : VMs defined inline may NOT replace previous VM definitions
+2025-11-13 17:06:25,925 - Velocimacro : allowInlineLocal = false : VMs defined inline will be global in scope if allowed.
+2025-11-13 17:06:25,925 - Velocimacro : autoload off : VM system will not automatically reload global library macros
+2025-11-13 17:06:25,934 - ResourceManager : found invitation_template.vm with loader org.apache.velocity.runtime.resource.loader.FileResourceLoader
